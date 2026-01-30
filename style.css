@@ -1,0 +1,11 @@
+body { font-family:"Segoe UI", sans-serif; background:#f8fafc; margin:0; }
+h1,h2,h3{color:#0369a1;}
+.card {background:#fff; padding:20px; margin:15px; border-radius:14px; box-shadow:0 10px 20px rgba(0,0,0,0.08);}
+input, select, button {width:100%; padding:10px; margin:8px 0; border-radius:6px; border:1px solid #ccc;}
+button {background:#0284c7; color:#fff; border:none; font-weight:bold;}
+button:hover{background:#0369a1; cursor:pointer;}
+ul{list-style:none; padding:0;}
+li{background:#e0f2fe; padding:10px; margin-bottom:5px; border-radius:6px;}
+.delete{background:#ef4444;}
+.dashboard{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px; padding:20px;}
+.stat{font-size:26px; font-weight:bold; color:#0369a1;}
